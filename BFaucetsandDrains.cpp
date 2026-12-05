@@ -10,7 +10,7 @@ int main(){
             break;
         }
         else if(str.find('x') != string::npos){
-            cout<<"Drain"<<" "<<str.find('x')<<endl;
+            cout<<"Drain"<<" "<<(str.find('x')+1)<<endl;
             break;
         }
         else{
